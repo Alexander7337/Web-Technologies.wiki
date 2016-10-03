@@ -2,7 +2,9 @@
 
 [Webpage](https://rawgit.com/Alexander7337/Web-Technologies/master/CSS-Layout/Webpage/index.html)
 
-[Responsive-demo-01](https://rawgit.com/Alexander7337/Web-Technologies/master/ResponsiveDesign-And-Bootstrap/Problem-01/index.html)
+[ResponsiveDesign-demo-01](https://rawgit.com/Alexander7337/Web-Technologies/master/ResponsiveDesign-And-Bootstrap/Problem-01/index.html)
+
+[ResponsiveDesign-demo-02](https://rawgit.com/Alexander7337/Web-Technologies/master/ResponsiveDesign-And-Bootstrap/Problem-02/index.html)
 
 [WebsiteHeader](https://rawgit.com/Alexander7337/Web-Technologies/master/CSS-Layout/WebsiteHeader/index.html)
 
