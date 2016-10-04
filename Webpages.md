@@ -6,6 +6,8 @@
 
 [ResponsiveDesign-demo-02](https://rawgit.com/Alexander7337/Web-Technologies/master/ResponsiveDesign-And-Bootstrap/Problem-02/index.html)
 
+[EditUserFrom](https://rawgit.com/Alexander7337/Web-Technologies/master/Exam-Solutions/Problem-01-Option_Panels/index.html) - _Task description and expected result [here](https://github.com/Alexander7337/Web-Technologies/tree/master/Exam-Tasks)_
+
 [Bootstrap-demo](https://rawgit.com/Alexander7337/Web-Technologies/master/ResponsiveDesign-And-Bootstrap/Problem-03/index.html)
 
 [WebsiteHeader](https://rawgit.com/Alexander7337/Web-Technologies/master/CSS-Layout/WebsiteHeader/index.html)
