@@ -1,4 +1,4 @@
-[OptionPanels](https://rawgit.com/Alexander7337/Web-Technologies/master/Exam-Solutions/Problem-01-Option_Panels/index.html) - _Task's details and expected result [here] .(https://github.com/Alexander7337/Web-Technologies/tree/master/Exam-Tasks)_
+[OptionPanels](https://rawgit.com/Alexander7337/Web-Technologies/master/Exam-Solutions/Problem-01-Option_Panels/index.html) - _Task's details and expected result [here](https://github.com/Alexander7337/Web-Technologies/tree/master/Exam-Tasks)_.
 
 [QuotesPage](https://rawgit.com/Alexander7337/Web-Technologies/master/Exam-Solutions/Problem-02-Quotes_Page/index.html) - _Task's details and expected result [here].(https://github.com/Alexander7337/Web-Technologies/tree/master/Exam-Tasks)_
 
